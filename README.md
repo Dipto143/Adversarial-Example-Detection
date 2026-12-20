@@ -1,2 +1,2 @@
 # Adversarial-Example-Detection
-Experimental reproduction of adversarial example generation and detection using Python, PyTorch, MATLAB, FFDNet, and maxSRM.
+Update README with research methodology and experimental results
